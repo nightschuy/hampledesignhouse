@@ -5,8 +5,24 @@
         <link>https://hampledesignhouse.com/blog/</link>
         <description>Notes on design, AI, and shipping fast, from an AI-accelerated web and brand studio in Fort Lauderdale.</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 08 Dec 2026 13:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 10 Dec 2026 13:00:00 GMT</lastBuildDate>
         <atom:link href="https://hampledesignhouse.com/blog/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title>Google Business Profile Booking Button: You Now Choose Which Shows</title>
+            <link>https://hampledesignhouse.com/blog/google-business-profile-booking-button/</link>
+            <guid isPermaLink="true">https://hampledesignhouse.com/blog/google-business-profile-booking-button/</guid>
+            <pubDate>Thu, 10 Dec 2026 13:00:00 GMT</pubDate>
+            <category>Lead Generation</category>
+            <description>Google now lets you pick which booking and reservation links show on your Business Profile. How to set it up, what to turn off, and how to track it.</description>
+        </item>
+        <item>
+            <title>Flagline: A One-Word Beach Conditions App for South Florida</title>
+            <link>https://hampledesignhouse.com/blog/beach-conditions-app-south-florida/</link>
+            <guid isPermaLink="true">https://hampledesignhouse.com/blog/beach-conditions-app-south-florida/</guid>
+            <pubDate>Thu, 10 Dec 2026 13:00:00 GMT</pubDate>
+            <category>Case Study</category>
+            <description>Flagline turns NWS rip current forecasts, UV and wave data into one word for South Florida beaches: Go, Maybe or Skip. A product design case study.</description>
+        </item>
         <item>
             <title>AI Overview Clicks in Search Console: How to Read Your New Data</title>
             <link>https://hampledesignhouse.com/blog/ai-overview-clicks-search-console/</link>

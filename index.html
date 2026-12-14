@@ -95,6 +95,8 @@
         "Web Development",
         "Graphic Design",
         "Brand Identity Design",
+        "Product Design",
+        "Marketing Technology Consulting",
         "Creative Direction"
       ],
       "sameAs": [
@@ -121,6 +123,14 @@
               "@type": "Service",
               "name": "Graphic & Brand Identity",
               "description": "Visual identity, brand guidelines, and marketing creative that translate across every touchpoint."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product & Martech Design",
+              "description": "App and product interface design, clickable prototypes, and the marketing stack behind a launch: campaign landing systems, lifecycle email, and analytics wired to measure it."
             }
           }
         ]
@@ -153,7 +163,7 @@
           "name": "What does Hample Design House do?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hample Design House is a creative studio focused on two things done exceptionally: web design & development, and graphic & brand identity. Every project is accelerated by AI-native workflows and directed by a human, so you get high-end work in a fraction of the usual timeline."
+            "text": "Hample Design House is a creative studio focused on three crafts: web design & development, graphic & brand identity, and product & martech design. Every project is accelerated by AI-native workflows and directed by a human, so you get high-end work in a fraction of the usual timeline."
           }
         },
         {
@@ -489,14 +499,14 @@
         /* ─── SERVICES ─── */
         #services { background: var(--paper); }
         .services-grid {
-            display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
+            display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;
         }
         .svc {
             background: var(--card);
             border: 1px solid var(--line);
             border-radius: var(--r-card);
-            padding: 2.6rem;
-            display: flex; flex-direction: column; gap: 1.4rem;
+            padding: 2.2rem;
+            display: flex; flex-direction: column; gap: 1.3rem;
             position: relative; overflow: hidden;
             transition: transform 0.4s cubic-bezier(.2,.8,.2,1), box-shadow 0.4s, border-color 0.4s;
         }
@@ -762,6 +772,8 @@
             .band-grid { grid-template-columns: 1fr 1fr; }
             .band-lead { grid-column: 1 / -1; }
             .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+            .services-grid { grid-template-columns: 1fr 1fr; }
+            .services-grid .svc:nth-child(3) { grid-column: 1 / -1; }
             .builds { grid-template-columns: 1fr; }
             .build { display: grid; grid-template-columns: 1.05fr 1fr; }
             .build-frame { display: flex; flex-direction: column; border-bottom: none; border-right: 1px solid var(--rule); padding-bottom: 0.7rem; }
@@ -774,6 +786,7 @@
             #hero { padding: calc(var(--nav-h) + 1.25rem) 0 2.5rem; min-height: auto; }
             .sec-head { margin-bottom: 2.5rem; }
             .services-grid { grid-template-columns: 1fr; gap: 1rem; }
+            .services-grid .svc:nth-child(3) { grid-column: auto; }
             .svc { padding: 1.8rem; }
             .band-grid { grid-template-columns: 1fr; gap: 1.4rem; }
             .band-item { border-left: none; border-top: 1px solid rgba(242,240,234,0.16); padding-left: 0; padding-top: 1.2rem; }
@@ -858,7 +871,7 @@
                         <a href="#services" class="btn btn-line" data-scroll>What I Do</a>
                     </div>
                     <div class="hero-meta reveal">
-                        <div class="meta-item"><div class="meta-k">02</div><div class="meta-v">Core Crafts</div></div>
+                        <div class="meta-item"><div class="meta-k">03</div><div class="meta-v">Core Crafts</div></div>
                         <div class="meta-item"><div class="meta-k">Days</div><div class="meta-v">Not Months</div></div>
                         <div class="meta-item"><div class="meta-k">SoFla</div><div class="meta-v">+ Remote</div></div>
                     </div>
@@ -886,7 +899,7 @@
     <section id="services" class="block">
         <div class="wrap">
             <div class="sec-head">
-                <h2 class="sec-title display reveal">Two crafts.<br>Done exceptionally.</h2>
+                <h2 class="sec-title display reveal">Three crafts.<br>Done exceptionally.</h2>
                 <p class="sec-note reveal">I deliberately do less, better. Every project runs on AI-native workflows, so you get agency-grade output without the agency timeline or overhead.</p>
             </div>
             <div class="services-grid">
@@ -914,6 +927,19 @@
                     <p class="svc-desc">Identities built to endure. Type and color languages, brand guidelines, and the marketing creative that carries them, cohesive across every touchpoint.</p>
                     <div class="svc-tags">
                         <span>Visual Identity</span><span>Brand Guidelines</span><span>Social / Ad Creative</span><span>Pitch Decks</span>
+                    </div>
+                </article>
+                <article class="svc reveal">
+                    <div class="svc-top">
+                        <div class="svc-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="12" cy="18" r="2.4"/><path d="M7.7 7.7l2.9 8.1M16.3 7.7l-2.9 8.1M8.4 6h7.2"/></svg>
+                        </div>
+                        <div class="svc-num">03</div>
+                    </div>
+                    <h3 class="svc-name">Product &amp; Martech Design</h3>
+                    <p class="svc-desc">The interface and the machine behind it. Product and app UI, clickable prototypes, and the marketing stack a launch runs on: campaign landing systems, lifecycle email, and analytics wired so you can see what the work earned.</p>
+                    <div class="svc-tags">
+                        <span>Product &amp; App UI</span><span>Prototypes</span><span>Design Systems</span><span>Landing Systems</span><span>Lifecycle Email</span><span>GA4 &amp; Conversion Tracking</span>
                     </div>
                 </article>
                 <div class="svc-foot reveal">
@@ -1086,7 +1112,7 @@
             <div class="faq-list reveal">
                 <div class="faq-item">
                     <button class="faq-q">What does Hample Design House do? <span class="ico"></span></button>
-                    <div class="faq-a"><p>I'm a creative studio focused on two things done exceptionally: web design &amp; development, and graphic &amp; brand identity. Every project is accelerated by AI-native workflows and directed by a human, so you get high-end work in a fraction of the usual timeline.</p></div>
+                    <div class="faq-a"><p>I'm a creative studio focused on three crafts: web design &amp; development, graphic &amp; brand identity, and product &amp; martech design. Every project is accelerated by AI-native workflows and directed by a human, so you get high-end work in a fraction of the usual timeline.</p></div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-q">Where are you located? <span class="ico"></span></button>

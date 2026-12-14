@@ -12,7 +12,7 @@ Live: [hampledesignhouse.com](https://hampledesignhouse.com)
 - Inter (Google Fonts) + Helvetica for display/wordmark
 
 ## Concept builds (`#work`)
-The Work section showcases three concept sites served from `concepts/`:
+The Work section showcases four concept builds, three of them served from `concepts/`:
 - `concepts/ember-and-oak/`, `concepts/form-and-field/`: plain static HTML, edit in place
 - `concepts/driftline/`: **build output, don't hand-edit.** Source is the Vite + React + Tailwind
   project in `apps/driftline/` (`npm install && npm run build` there writes into `concepts/driftline/`)
@@ -25,8 +25,15 @@ The Work section showcases three concept sites served from `concepts/`:
   sips -s format avif -s formatOptions 55 /tmp/driftline.png --out concepts/previews/driftline-1440.avif
   sips -s format jpeg -s formatOptions 72 --resampleWidth 800 /tmp/driftline.png --out concepts/previews/driftline-800.jpg
   ```
+- **Flagline** is the exception: it lives in its own repo
+  ([nightschuy/flagline](https://github.com/nightschuy/flagline)) and is served from its own GitHub
+  Pages at <https://nightschuy.github.io/flagline/>, so nothing but the preview image and the card
+  markup live here. Its preview is captured from the live URL with `?demo=go` pinned, so the shot
+  always shows a Go verdict rather than whatever the surf is doing that day.
+
 Each card's theme (palette + typeface it switches to on hover) lives in the `.build[data-theme=…]`
-tokens in `index.html`.
+tokens in `index.html`. A concept whose display face isn't already loaded also needs adding to the
+subsetted Google Fonts `<link>` in the head, `text=` glyph list included.
 
 ## Blog (`/blog/`)
 Posts are markdown in `_blog/posts/NN-slug.md` (frontmatter: title, slug, description, keywords,

@@ -200,7 +200,7 @@
     <link rel="dns-prefetch" href="https://unpkg.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Concept-build card names only: subset to the glyphs they use, so three extra faces cost a few KB -->
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Geist:wght@600&family=Inter+Tight:wght@500&text=EmberOakDriftlnFod%20%26&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Cormorant+Garamond:wght@500&family=Geist:wght@600&family=Inter+Tight:wght@500&text=EmberOakDriftlnFodg%20%26&display=swap" rel="stylesheet">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
 
@@ -572,7 +572,7 @@
            The --x-* tokens hold each concept's theme; --bg/--hi/--dim/--rule
            are what the card actually paints with, so swapping them is the
            whole theme change and the color transitions come for free. */
-        .builds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .builds { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
         .builds > .reveal { display: flex; }
         .build {
             --bg: var(--card); --bg-2: var(--bone); --hi: var(--ink); --dim: var(--ink-2);
@@ -592,6 +592,11 @@
             --x-bg: #000000; --x-bg-2: #0D0D12; --x-hi: #FAFAFA; --x-dim: #9CA3AF;
             --x-rule: rgba(255,255,255,0.12); --x-pop: #B48CDE;
             --x-font: 'Geist', 'Helvetica Neue', Arial, sans-serif;
+        }
+        .build[data-theme="flagline"] {
+            --x-bg: #F4F1EA; --x-bg-2: #E9E4DA; --x-hi: #0F2536; --x-dim: #55636E;
+            --x-rule: rgba(15,37,54,0.14); --x-pop: #1E7A4F;
+            --x-font: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;
         }
         .build[data-theme="field"] {
             --x-bg: #F6F5F2; --x-bg-2: #E4E2DB; --x-hi: #121212; --x-dim: #5F5E5A;
@@ -639,6 +644,7 @@
         .build-name { font-family: var(--x-font); font-weight: 600; font-size: 1.75rem; letter-spacing: -0.03em; line-height: 1.05; }
         .build[data-theme="ember"] .build-name { font-weight: 500; font-size: 2.05rem; letter-spacing: 0; }
         .build[data-theme="field"] .build-name { font-weight: 500; letter-spacing: -0.045em; }
+        .build[data-theme="flagline"] .build-name { font-weight: 700; letter-spacing: -0.025em; }
         .build-desc { color: var(--dim); font-size: 0.9rem; line-height: 1.7; transition: color 0.5s; }
         .build-spec {
             display: flex; align-items: center; gap: 0.8rem;
@@ -967,23 +973,46 @@
     <section id="work" class="block">
         <div class="wrap">
             <div class="sec-head">
-                <h2 class="sec-title display reveal">Sites, built<br>from scratch.</h2>
-                <p class="sec-note reveal">Three concept builds, each designed and hand-coded for a different kind of business. No templates, no page builders. Every one is live, so click through.</p>
+                <h2 class="sec-title display reveal">Built from<br>scratch.</h2>
+                <p class="sec-note reveal">Four concept builds: three sites and a working app, each designed and hand-coded from scratch. No templates, no page builders. Every one is live, so click through.</p>
             </div>
             <div class="builds">
                 <div class="reveal">
+                    <a href="https://nightschuy.github.io/flagline/" target="_blank" rel="noopener" class="build" data-theme="flagline" data-concept="flagline">
+                        <div class="build-frame" aria-hidden="true">
+                            <div class="build-bar"><i></i><i></i><i></i><span class="build-url">nightschuy.github.io/flagline</span></div>
+                            <div class="build-shot">
+                                <picture>
+                                    <source type="image/avif" srcset="concepts/previews/flagline-800.avif 800w, concepts/previews/flagline-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 60vw, 590px">
+                                    <img src="concepts/previews/flagline-800.jpg" alt="" width="800" height="555" loading="lazy" decoding="async">
+                                </picture>
+                            </div>
+                        </div>
+                        <div class="build-body">
+                            <div class="build-meta"><span><b>01</b> &nbsp;Product Design</span><span>React &middot; TypeScript</span></div>
+                            <h3 class="build-name">Flagline</h3>
+                            <p class="build-desc">Should I go to the beach right now? One word for South Florida beaches, built on live NWS surf and marine data.</p>
+                            <div class="build-spec">
+                                <span class="build-chips" aria-hidden="true"><i style="--c:#0F2536"></i><i style="--c:#F4F1EA"></i><i style="--c:#1E7A4F"></i></span>
+                                <span>Bricolage Grotesque &middot; Inter</span>
+                            </div>
+                            <div class="build-foot"><span>Apps, tools &amp; product design</span><span class="build-go" aria-hidden="true">&#8599;</span></div>
+                        </div>
+                    </a>
+                </div>
+                <div class="reveal" style="transition-delay:0.1s">
                     <a href="concepts/ember-and-oak/" class="build" data-theme="ember" data-concept="ember-and-oak">
                         <div class="build-frame" aria-hidden="true">
                             <div class="build-bar"><i></i><i></i><i></i><span class="build-url">emberandoak.com</span></div>
                             <div class="build-shot">
                                 <picture>
-                                    <source type="image/avif" srcset="concepts/previews/ember-and-oak-800.avif 800w, concepts/previews/ember-and-oak-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 46vw, 400px">
+                                    <source type="image/avif" srcset="concepts/previews/ember-and-oak-800.avif 800w, concepts/previews/ember-and-oak-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 60vw, 590px">
                                     <img src="concepts/previews/ember-and-oak-800.jpg" alt="" width="800" height="556" loading="lazy" decoding="async">
                                 </picture>
                             </div>
                         </div>
                         <div class="build-body">
-                            <div class="build-meta"><span><b>01</b> &nbsp;Restaurant</span><span>HTML · CSS</span></div>
+                            <div class="build-meta"><span><b>02</b> &nbsp;Restaurant</span><span>HTML · CSS</span></div>
                             <h3 class="build-name">Ember &amp; Oak</h3>
                             <p class="build-desc">A wood-fired dining room. Dark and editorial, with every path leading to the reservation.</p>
                             <div class="build-spec">
@@ -1000,13 +1029,13 @@
                             <div class="build-bar"><i></i><i></i><i></i><span class="build-url">driftline.io</span></div>
                             <div class="build-shot">
                                 <picture>
-                                    <source type="image/avif" srcset="concepts/previews/driftline-800.avif 800w, concepts/previews/driftline-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 46vw, 400px">
+                                    <source type="image/avif" srcset="concepts/previews/driftline-800.avif 800w, concepts/previews/driftline-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 60vw, 590px">
                                     <img src="concepts/previews/driftline-800.jpg" alt="" width="800" height="556" loading="lazy" decoding="async">
                                 </picture>
                             </div>
                         </div>
                         <div class="build-body">
-                            <div class="build-meta"><span><b>02</b> &nbsp;SaaS Product</span><span>React · Tailwind</span></div>
+                            <div class="build-meta"><span><b>03</b> &nbsp;SaaS Product</span><span>React · Tailwind</span></div>
                             <h3 class="build-name">Driftline</h3>
                             <p class="build-desc">A software launch page with bento features, a mock product UI, and pricing built to convert.</p>
                             <div class="build-spec">
@@ -1017,19 +1046,19 @@
                         </div>
                     </a>
                 </div>
-                <div class="reveal" style="transition-delay:0.2s">
+                <div class="reveal" style="transition-delay:0.1s">
                     <a href="concepts/form-and-field/" class="build" data-theme="field" data-concept="form-and-field">
                         <div class="build-frame" aria-hidden="true">
                             <div class="build-bar"><i></i><i></i><i></i><span class="build-url">formandfield.studio</span></div>
                             <div class="build-shot">
                                 <picture>
-                                    <source type="image/avif" srcset="concepts/previews/form-and-field-800.avif 800w, concepts/previews/form-and-field-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 46vw, 400px">
+                                    <source type="image/avif" srcset="concepts/previews/form-and-field-800.avif 800w, concepts/previews/form-and-field-1440.avif 1440w" sizes="(max-width: 720px) 92vw, (max-width: 1000px) 60vw, 590px">
                                     <img src="concepts/previews/form-and-field-800.jpg" alt="" width="800" height="556" loading="lazy" decoding="async">
                                 </picture>
                             </div>
                         </div>
                         <div class="build-body">
-                            <div class="build-meta"><span><b>03</b> &nbsp;Architecture</span><span>HTML · CSS</span></div>
+                            <div class="build-meta"><span><b>04</b> &nbsp;Architecture</span><span>HTML · CSS</span></div>
                             <h3 class="build-name">Form &amp; Field</h3>
                             <p class="build-desc">An architecture and interiors studio. Quiet palette, big type, and a filterable project gallery.</p>
                             <div class="build-spec">
